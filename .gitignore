@@ -17,5 +17,5 @@ frontend/build/
 # Model training artifacts (keep final model only)
 GoEmotions/results/
 
-# Optional: exclude large artifacts not needed
+# Optional: exclude large artifacts not needed 
 # GoEmotions/final_model/tokenizer.json
