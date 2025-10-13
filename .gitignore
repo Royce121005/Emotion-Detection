@@ -1,0 +1,21 @@
+﻿# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node/React
+frontend/node_modules/
+frontend/build/
+*.log
+
+# OS
+.DS_Store
+
+# Env
+.env
+
+# Model training artifacts (keep final model only)
+GoEmotions/results/
+
+# Optional: exclude large artifacts not needed
+# GoEmotions/final_model/tokenizer.json
